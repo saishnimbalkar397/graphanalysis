@@ -17,7 +17,11 @@ export default function Sidebar({
     <div className="w-96 bg-gray-800 border-r border-gray-700 flex flex-col h-screen overflow-y-auto">
       {/* Header */}
       <div className="p-6 border-b border-gray-700">
-        <h1 className="text-2xl font-bold text-white">GraphAnalysis</h1>
+        <h1 className="text-3xl md:text-4xl font-extrabold tracking-tight text-white">
+  Graph<span className="text-blue-400">Analysis</span>
+</h1>
+        
+        
         
       </div>
 
@@ -202,9 +206,7 @@ export default function Sidebar({
 
       {/* Footer */}
       <div className="p-6 border-t border-gray-700">
-        <p className="text-xs text-gray-500">
-          Powered by Desmos API & Math.js
-        </p>
+       
       </div>
     </div>
   )
